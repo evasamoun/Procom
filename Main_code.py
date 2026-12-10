@@ -3,6 +3,9 @@ import os
 import random
 import time
 
+#"test chiara : bonne réception du code"
+
+
 # ---------- Paramètres (cahier des charges) ----------
 FICHIER_CSV = "mesures.csv"
 PERIODE_MESURE = 10          # s : une mesure toutes les 10 s
